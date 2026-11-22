@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795272683771,
+ "updatedAt": 1795362549864,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -548,10 +548,10 @@
    "memo": "우유, 요거트",
    "cat": "food",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1795272619072,
+   "updatedAt": 1795362547731,
    "createdAt": 1795272479755,
    "id": "mwqivqx86qkfqvuv"
   },
@@ -562,10 +562,10 @@
    "memo": "The First Valley Coffee",
    "cat": "food",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1795272619154,
+   "updatedAt": 1795362547819,
    "createdAt": 1795272552687,
    "id": "mwqixb73q6udgozr"
   },
@@ -576,10 +576,10 @@
    "memo": "까파오",
    "cat": "food",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1795272619235,
+   "updatedAt": 1795362547900,
    "createdAt": 1795272613911,
    "id": "mwqiymfrpj1dsl5b"
   },
@@ -590,10 +590,10 @@
    "memo": "유류비",
    "cat": "etc",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1795272654391,
+   "updatedAt": 1795362547976,
    "createdAt": 1795272654391,
    "id": "mwqizho72wltghbs"
   },
@@ -604,10 +604,10 @@
    "memo": "인도 음식",
    "cat": "food",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1795272681436,
+   "updatedAt": 1795362548056,
    "createdAt": 1795272681436,
    "id": "mwqj02jhpjc0m6dl"
   }
