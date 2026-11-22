@@ -1,5 +1,5 @@
 {
- "updatedAt": 1795362684681,
+ "updatedAt": 1795362742437,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -624,6 +624,23 @@
    "updatedAt": 1795362682452,
    "createdAt": 1795362682452,
    "id": "mws0l3ro6njjv0kc"
+  },
+  {
+   "amount": 800,
+   "title": "라오스 심카드",
+   "date": "2026-11-22",
+   "memo": "라오스 데이터 심",
+   "cat": "food",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1795362740595,
+   "createdAt": 1795362740595,
+   "id": "mws0mcmsa355qd5b"
   }
  ],
  "rounds": []
