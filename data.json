@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796132340098,
+ "updatedAt": 1796132383877,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -811,16 +811,19 @@
    "id": "mx4qpdr3nxvt2wsh"
   },
   {
-   "amount": 280,
+   "amount": 224,
    "title": "치앙마이 공항 - 숙소 택시비",
    "date": "2026-11-25",
    "memo": "택시비",
    "cat": "trans",
-   "who": [],
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132198667,
+   "updatedAt": 1796132382012,
    "createdAt": 1796132198667,
    "id": "mx4qqia3hcrsvu5o"
   },
