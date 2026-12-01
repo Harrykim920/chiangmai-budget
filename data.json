@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796134017350,
+ "updatedAt": 1796134105253,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1130,6 +1130,23 @@
    "updatedAt": 1796134014655,
    "createdAt": 1796134014655,
    "id": "mx4rtfi76nxe5tmv"
+  },
+  {
+   "amount": 88,
+   "title": "숙소 - 농부악공원 택시비",
+   "date": "2026-12-01",
+   "memo": "택시비",
+   "cat": "trans",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796134102917,
+   "createdAt": 1796134102917,
+   "id": "mx4rvblxpn3ux4dz"
   }
  ],
  "rounds": []
