@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796133049294,
+ "updatedAt": 1796133194100,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -917,16 +917,19 @@
    "id": "mx4r5tc3vy7my6ji"
   },
   {
-   "amount": 199,
+   "amount": 159.2,
    "title": "숙소 - 찡짜이 마켓 택시비",
    "date": "2026-11-29",
    "memo": "택시비",
    "cat": "trans",
-   "who": [],
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796133012039,
+   "updatedAt": 1796133191881,
    "createdAt": 1796133000588,
    "id": "mx4r7p1oec2qyok7"
   },
