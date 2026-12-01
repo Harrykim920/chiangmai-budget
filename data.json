@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796132534814,
+ "updatedAt": 1796132551881,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -807,16 +807,19 @@
    "id": "mx4qmw7ta5ya5zar"
   },
   {
-   "amount": 100,
+   "amount": 80,
    "title": "숙소 - 마야몰 택시비",
    "date": "2026-11-28",
    "memo": "택시비",
    "cat": "trans",
-   "who": [],
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132066955,
+   "updatedAt": 1796132549822,
    "createdAt": 1796132062049,
    "id": "mx4qnkv5q5vshewu"
   },
