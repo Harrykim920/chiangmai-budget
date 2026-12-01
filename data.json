@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796131649641,
+ "updatedAt": 1796131662304,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -715,14 +715,14 @@
   {
    "amount": 311.25,
    "title": "장보기(BIG C - 계란, 물, 젓가락 등)",
-   "date": "2026-12-01",
+   "date": "2026-11-26",
    "memo": "장보기",
    "cat": "shop",
    "who": [],
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796131647476,
+   "updatedAt": 1796131660459,
    "createdAt": 1796131647476,
    "id": "mx4qeoz8xz9rpuip"
   }
