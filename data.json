@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796133338796,
+ "updatedAt": 1796133394472,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -966,6 +966,23 @@
    "updatedAt": 1796133336786,
    "createdAt": 1796133336786,
    "id": "mx4rewgicqzw07zu"
+  },
+  {
+   "amount": 215.2,
+   "title": "선데이마켓 - 꽃축제 이동 택시비",
+   "date": "2026-11-29",
+   "memo": "택시비",
+   "cat": "trans",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796133392221,
+   "createdAt": 1796133392221,
+   "id": "mx4rg38drktfc0x2"
   }
  ],
  "rounds": []
