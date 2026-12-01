@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796134358674,
+ "updatedAt": 1796134406622,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1198,6 +1198,23 @@
    "updatedAt": 1796134355202,
    "createdAt": 1796134355202,
    "id": "mx4s0q9u1kaqb7gh"
+  },
+  {
+   "amount": 376,
+   "title": "카페(커피+케잌)",
+   "date": "2026-12-01",
+   "memo": "카페",
+   "cat": "cafe",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796134403585,
+   "createdAt": 1796134403585,
+   "id": "mx4s1rlt1p4n3eys"
   }
  ],
  "rounds": []
