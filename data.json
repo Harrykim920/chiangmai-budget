@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796133681238,
+ "updatedAt": 1796133742587,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1065,6 +1065,23 @@
    "updatedAt": 1796133679168,
    "createdAt": 1796133679168,
    "id": "mx4rm8n4gigf2ord"
+  },
+  {
+   "amount": 1088,
+   "title": "한식당 식사",
+   "date": "2026-11-30",
+   "memo": "한식당",
+   "cat": "food",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796133739613,
+   "createdAt": 1796133739613,
+   "id": "mx4rnja5amwyrvii"
   }
  ],
  "rounds": []
