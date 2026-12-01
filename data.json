@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796131861104,
+ "updatedAt": 1796131989679,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -753,6 +753,20 @@
    "updatedAt": 1796131858813,
    "createdAt": 1796131858813,
    "id": "mx4qj81q0ixjif3z"
+  },
+  {
+   "amount": 110,
+   "title": "숙소-치앙마이 대학교 택시비",
+   "date": "2026-11-28",
+   "memo": "택시비",
+   "cat": "trans",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796131987459,
+   "createdAt": 1796131987459,
+   "id": "mx4qlzb7hiq1rdvo"
   }
  ],
  "rounds": []
