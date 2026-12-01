@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796132797430,
+ "updatedAt": 1796132914943,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -901,6 +901,20 @@
    "updatedAt": 1796132795328,
    "createdAt": 1796132795328,
    "id": "mx4r3ao08n3uwj1j"
+  },
+  {
+   "amount": 400,
+   "title": "트래킹 코스 - 숙소 택시비",
+   "date": "2026-11-29",
+   "memo": "택시비",
+   "cat": "trans",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796132912835,
+   "createdAt": 1796132912835,
+   "id": "mx4r5tc3vy7my6ji"
   }
  ],
  "rounds": []
