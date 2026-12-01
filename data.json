@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796133822672,
+ "updatedAt": 1796133943976,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1099,6 +1099,23 @@
    "updatedAt": 1796133819754,
    "createdAt": 1796133819754,
    "id": "mx4rp94ahaz0z7l4"
+  },
+  {
+   "amount": 699.2,
+   "title": "시장 장보기(과일 및 야채 + 물)",
+   "date": "2026-11-30",
+   "memo": "장보기",
+   "cat": "shop",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796133940470,
+   "createdAt": 1796133940470,
+   "id": "mx4rru9iwnsu3awf"
   }
  ],
  "rounds": []
