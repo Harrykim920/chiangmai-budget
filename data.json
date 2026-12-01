@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796131178538,
+ "updatedAt": 1796131320152,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -655,6 +655,20 @@
    "updatedAt": 1796131175902,
    "createdAt": 1796131175902,
    "id": "mx4q4l3z2xvp1rwj"
+  },
+  {
+   "amount": 144,
+   "title": "그랩 택시비",
+   "date": "2026-12-01",
+   "memo": "므앙마이 과일시장",
+   "cat": "trans",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796131318228,
+   "createdAt": 1796131318228,
+   "id": "mx4q7mxgnskpdngk"
   }
  ],
  "rounds": []
