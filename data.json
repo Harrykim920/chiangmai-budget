@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796132331993,
+ "updatedAt": 1796132340098,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -827,7 +827,7 @@
   {
    "amount": 1152.8,
    "title": "마야몰 일본 카레",
-   "date": "2026-12-28",
+   "date": "2026-11-28",
    "memo": "일본 카레",
    "cat": "food",
    "who": [
@@ -837,7 +837,7 @@
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132329525,
+   "updatedAt": 1796132338112,
    "createdAt": 1796132329525,
    "id": "mx4qtb91rw88h9lh"
   }
