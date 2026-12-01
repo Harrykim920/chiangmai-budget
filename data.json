@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796131407120,
+ "updatedAt": 1796131461813,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -683,6 +683,20 @@
    "updatedAt": 1796131405060,
    "createdAt": 1796131405060,
    "id": "mx4q9hxg84o5ii0m"
+  },
+  {
+   "amount": 700,
+   "title": "과일시장 과일 구입",
+   "date": "2026-11-26",
+   "memo": "추가 과일 구매",
+   "cat": "food",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796131459084,
+   "createdAt": 1796131459084,
+   "id": "mx4qanm41v2t7w9j"
   }
  ],
  "rounds": []
