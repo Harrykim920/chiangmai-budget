@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796134488356,
+ "updatedAt": 1796222649935,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -649,10 +649,10 @@
    "memo": "콘깬 가는길 약국 약 구매",
    "cat": "etc",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796131175902,
+   "updatedAt": 1796222643163,
    "createdAt": 1796131175902,
    "id": "mx4q4l3z2xvp1rwj"
   },
@@ -666,10 +666,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132402457,
+   "updatedAt": 1796222644266,
    "createdAt": 1796131318228,
    "id": "mx4q7mxgnskpdngk"
   },
@@ -683,10 +683,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132419362,
+   "updatedAt": 1796222644418,
    "createdAt": 1796131405060,
    "id": "mx4q9hxg84o5ii0m"
   },
@@ -700,10 +700,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132432787,
+   "updatedAt": 1796222644565,
    "createdAt": 1796131459084,
    "id": "mx4qanm41v2t7w9j"
   },
@@ -717,10 +717,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132447113,
+   "updatedAt": 1796222644720,
    "createdAt": 1796131517527,
    "id": "mx4qbwpj5f6b3zmr"
   },
@@ -734,10 +734,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132470200,
+   "updatedAt": 1796222644851,
    "createdAt": 1796131647476,
    "id": "mx4qeoz8xz9rpuip"
   },
@@ -751,10 +751,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132488320,
+   "updatedAt": 1796222645827,
    "createdAt": 1796131817404,
    "id": "mx4qic3gu0prf98b"
   },
@@ -768,10 +768,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132503380,
+   "updatedAt": 1796222645992,
    "createdAt": 1796131858813,
    "id": "mx4qj81q0ixjif3z"
   },
@@ -847,10 +847,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796132382012,
+   "updatedAt": 1796222643352,
    "createdAt": 1796132198667,
    "id": "mx4qqia3hcrsvu5o"
   },
@@ -1124,10 +1124,10 @@
    "memo": "라오스 여행",
    "cat": "etc",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796134014655,
+   "updatedAt": 1796222643509,
    "createdAt": 1796134014655,
    "id": "mx4rtfi76nxe5tmv"
   },
