@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796222823950,
+ "updatedAt": 1796222842238,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1305,6 +1305,20 @@
    "updatedAt": 1796222822008,
    "createdAt": 1796222822008,
    "id": "mx68ovp460hpj4sg"
+  },
+  {
+   "amount": 2400,
+   "title": "마사지 비용",
+   "date": "2026-12-02",
+   "memo": "발마사지",
+   "cat": "spa",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796222839423,
+   "createdAt": 1796222839423,
+   "id": "mx68p94vk2lb25kh"
   }
  ],
  "rounds": []
