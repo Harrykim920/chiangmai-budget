@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796222842238,
+ "updatedAt": 1796222885305,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1319,6 +1319,20 @@
    "updatedAt": 1796222839423,
    "createdAt": 1796222839423,
    "id": "mx68p94vk2lb25kh"
+  },
+  {
+   "amount": 1952,
+   "title": "저녁 김치찜(소원 한식당)",
+   "date": "2026-12-02",
+   "memo": "저녁식사",
+   "cat": "food",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796222880682,
+   "createdAt": 1796222880682,
+   "id": "mx68q4yy3yzgdlyq"
   }
  ],
  "rounds": []
