@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796222806581,
+ "updatedAt": 1796222823950,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1291,6 +1291,20 @@
    "updatedAt": 1796222804434,
    "createdAt": 1796222804434,
    "id": "mx68oi4y5xrsl6sj"
+  },
+  {
+   "amount": 375,
+   "title": "카페 커피 비용",
+   "date": "2026-12-02",
+   "memo": "커피",
+   "cat": "cafe",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796222822008,
+   "createdAt": 1796222822008,
+   "id": "mx68ovp460hpj4sg"
   }
  ],
  "rounds": []
