@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796222654931,
+ "updatedAt": 1796222660757,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1011,10 +1011,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796133521205,
+   "updatedAt": 1796222652553,
    "createdAt": 1796133521205,
    "id": "mx4riur97xhj63n8"
   },
@@ -1028,10 +1028,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796133559899,
+   "updatedAt": 1796222652678,
    "createdAt": 1796133559899,
    "id": "mx4rjom37iy1kewp"
   },
@@ -1042,10 +1042,10 @@
    "memo": "숙소비 예약",
    "cat": "stay",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796133608726,
+   "updatedAt": 1796222652807,
    "createdAt": 1796133608726,
    "id": "mx4rkqae99g2svmr"
   },
@@ -1059,10 +1059,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796133679168,
+   "updatedAt": 1796222652961,
    "createdAt": 1796133679168,
    "id": "mx4rm8n4gigf2ord"
   },
@@ -1076,10 +1076,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796133739613,
+   "updatedAt": 1796222653108,
    "createdAt": 1796133739613,
    "id": "mx4rnja5amwyrvii"
   },
@@ -1093,10 +1093,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796133819754,
+   "updatedAt": 1796222653267,
    "createdAt": 1796133819754,
    "id": "mx4rp94ahaz0z7l4"
   },
@@ -1110,10 +1110,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796133940470,
+   "updatedAt": 1796222653428,
    "createdAt": 1796133940470,
    "id": "mx4rru9iwnsu3awf"
   },
@@ -1141,10 +1141,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796134102917,
+   "updatedAt": 1796222654534,
    "createdAt": 1796134102917,
    "id": "mx4rvblxpn3ux4dz"
   },
@@ -1158,10 +1158,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796134160893,
+   "updatedAt": 1796222654674,
    "createdAt": 1796134160893,
    "id": "mx4rwkcdbq5hf6q7"
   },
@@ -1175,10 +1175,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796134211925,
+   "updatedAt": 1796222654826,
    "createdAt": 1796134211925,
    "id": "mx4rxnpxm97i9xs2"
   },
@@ -1192,10 +1192,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796134355202,
+   "updatedAt": 1796222654993,
    "createdAt": 1796134355202,
    "id": "mx4s0q9u1kaqb7gh"
   },
@@ -1209,10 +1209,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796134403585,
+   "updatedAt": 1796222655138,
    "createdAt": 1796134403585,
    "id": "mx4s1rlt1p4n3eys"
   },
@@ -1226,10 +1226,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796134434659,
+   "updatedAt": 1796222655302,
    "createdAt": 1796134434659,
    "id": "mx4s2fkz5q4jlm7g"
   },
@@ -1243,10 +1243,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796134484612,
+   "updatedAt": 1796222655460,
    "createdAt": 1796134484612,
    "id": "mx4s3i4knnqg6wuu"
   }
