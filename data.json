@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796304585578,
+ "updatedAt": 1796304599019,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1366,13 +1366,13 @@
    "amount": 580,
    "title": "점심 식사 (국수+카레)",
    "date": "2026-12-03",
-   "memo": "점심밥",
+   "memo": "점심밥+간식",
    "cat": "food",
    "who": [],
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796304583523,
+   "updatedAt": 1796304597136,
    "createdAt": 1796304583523,
    "id": "mx7ldbabjz5oi1qy"
   }
