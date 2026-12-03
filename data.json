@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796304315246,
+ "updatedAt": 1796304453176,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1335,7 +1335,7 @@
    "id": "mx68q4yy3yzgdlyq"
   },
   {
-   "amount": 5489,
+   "amount": 5768,
    "title": "차량 렌트비 (3일)",
    "date": "2026-12-03",
    "memo": "렌트비",
@@ -1344,7 +1344,7 @@
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796304312627,
+   "updatedAt": 1796304451157,
    "createdAt": 1796304312627,
    "id": "mx7l7i9ffpjzuf0i"
   }
