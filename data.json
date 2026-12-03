@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796304599019,
+ "updatedAt": 1796304649858,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1375,6 +1375,23 @@
    "updatedAt": 1796304597136,
    "createdAt": 1796304583523,
    "id": "mx7ldbabjz5oi1qy"
+  },
+  {
+   "amount": 160,
+   "title": "동굴사원 입장료",
+   "date": "2026-12-03",
+   "memo": "입장료",
+   "cat": "tour",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796304647469,
+   "createdAt": 1796304647469,
+   "id": "mx7leomlmoeklxun"
   }
  ],
  "rounds": []
