@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796439644309,
+ "updatedAt": 1796439700722,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1476,6 +1476,20 @@
    "updatedAt": 1796439633317,
    "createdAt": 1796439627581,
    "id": "mx9trry5014bfr9l"
+  },
+  {
+   "amount": 1309,
+   "title": "저녁 식사(소원 한식당)",
+   "date": "2026-12-04",
+   "memo": "한식당",
+   "cat": "food",
+   "who": [],
+   "settled": "manual",
+   "settledRate": 39.66,
+   "payer": "mmwm7r44ecssr",
+   "updatedAt": 1796439698506,
+   "createdAt": 1796439698506,
+   "id": "mx9ttaoa04qpwcd3"
   }
  ],
  "rounds": []
