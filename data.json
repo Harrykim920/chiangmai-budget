@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796439635875,
+ "updatedAt": 1796439641326,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1454,12 +1454,12 @@
    "title": "도이루앙 카페 커피 + 로띠",
    "date": "2026-12-04",
    "memo": "커피+로띠",
-   "cat": "food",
+   "cat": "cafe",
    "who": [],
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7qc0q3dxo",
-   "updatedAt": 1796439558091,
+   "updatedAt": 1796439638734,
    "createdAt": 1796439558091,
    "id": "mx9tqabviun5vxq3"
   },
