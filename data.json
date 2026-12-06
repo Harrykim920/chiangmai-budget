@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796439700722,
+ "updatedAt": 1796569736773,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1442,10 +1442,10 @@
    "memo": "커피+컵라면",
    "cat": "cafe",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796439642093,
+   "updatedAt": 1796569734521,
    "createdAt": 1796439499544,
    "id": "mx9tp15k3l6sb6pi"
   },
@@ -1456,10 +1456,10 @@
    "memo": "커피+로띠",
    "cat": "cafe",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7qc0q3dxo",
-   "updatedAt": 1796439638734,
+   "updatedAt": 1796569734630,
    "createdAt": 1796439558091,
    "id": "mx9tqabviun5vxq3"
   },
@@ -1470,10 +1470,10 @@
    "memo": "TATA CHIANGDAO",
    "cat": "cafe",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "manual",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796439633317,
+   "updatedAt": 1796569734761,
    "createdAt": 1796439627581,
    "id": "mx9trry5014bfr9l"
   },
