@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796569736773,
+ "updatedAt": 1796569883798,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1490,6 +1490,23 @@
    "updatedAt": 1796439698506,
    "createdAt": 1796439698506,
    "id": "mx9ttaoa04qpwcd3"
+  },
+  {
+   "amount": 1000,
+   "title": "창통 헤리티지 파크 입장료",
+   "date": "2026-12-06",
+   "memo": "입장료",
+   "cat": "tour",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796569881745,
+   "createdAt": 1796569881745,
+   "id": "mxbzbkpezy2f9p73"
   }
  ],
  "rounds": []
