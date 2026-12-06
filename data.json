@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796569954266,
+ "updatedAt": 1796570011068,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1537,6 +1537,20 @@
    "updatedAt": 1796569951513,
    "createdAt": 1796569951513,
    "id": "mxbzd2jdpbspm755"
+  },
+  {
+   "amount": 235,
+   "title": "숙소 - 카페 택시비",
+   "date": "2026-12-06",
+   "memo": "택시비",
+   "cat": "trans",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796570008679,
+   "createdAt": 1796570008679,
+   "id": "mxbzeanbyqqj1hmi"
   }
  ],
  "rounds": []
