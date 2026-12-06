@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796570118420,
+ "updatedAt": 1796570190705,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1593,6 +1593,20 @@
    "updatedAt": 1796570116167,
    "createdAt": 1796570116167,
    "id": "mxbzgll3dqqa6rvc"
+  },
+  {
+   "amount": 312,
+   "title": "피자집 - 숙소 택시비",
+   "date": "2026-12-06",
+   "memo": "택시비",
+   "cat": "trans",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796570188477,
+   "createdAt": 1796570188477,
+   "id": "mxbzi5dpygea4284"
   }
  ],
  "rounds": []
