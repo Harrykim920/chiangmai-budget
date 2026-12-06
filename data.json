@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796570380291,
+ "updatedAt": 1796570447051,
  "settings": {
   "endDate": "2026-12-16",
   "members": [
@@ -1621,6 +1621,20 @@
    "updatedAt": 1796570378210,
    "createdAt": 1796570378210,
    "id": "mxbzm7s2fjpft846"
+  },
+  {
+   "amount": 700,
+   "title": "렌트카 기름값",
+   "date": "2026-12-05",
+   "memo": "기름 충전",
+   "cat": "trans",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796570444752,
+   "createdAt": 1796570444752,
+   "id": "mxbznn4gdqe7kg9f"
   }
  ],
  "rounds": []
