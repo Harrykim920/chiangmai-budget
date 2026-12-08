@@ -1,7 +1,8 @@
 {
- "updatedAt": 1796570447051,
+ "updatedAt": 1796736153162,
  "settings": {
-  "endDate": "2026-12-16",
+  "tripName": "치앙마이 한달살기 공동경비",
+  "rate": 39.66,
   "members": [
    {
     "id": "mmwm7q4dcl32h",
@@ -19,12 +20,11 @@
     "size": 2
    }
   ],
-  "paid": {},
-  "rate": 39.66,
-  "roundUnit": 10,
-  "startDate": "2026-11-16",
   "treasurerId": "mmwm7q4dcl32h",
-  "tripName": "치앙마이 한달살기 공동경비"
+  "startDate": "2026-11-16",
+  "endDate": "2026-12-16",
+  "paid": {},
+  "roundUnit": 10
  },
  "expenses": [
   {
@@ -1501,10 +1501,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796569930983,
+   "updatedAt": 1796736150064,
    "createdAt": 1796569881745,
    "id": "mxbzbkpezy2f9p73"
   },
@@ -1517,10 +1517,10 @@
    "who": [
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796569923484,
+   "updatedAt": 1796736150145,
    "createdAt": 1796569915039,
    "id": "mxbzcae76a6y7xxu"
   },
@@ -1531,10 +1531,10 @@
    "memo": "마사지",
    "cat": "spa",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796569951513,
+   "updatedAt": 1796736150231,
    "createdAt": 1796569951513,
    "id": "mxbzd2jdpbspm755"
   },
@@ -1545,10 +1545,10 @@
    "memo": "택시비",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796570008679,
+   "updatedAt": 1796736150305,
    "createdAt": 1796570008679,
    "id": "mxbzeanbyqqj1hmi"
   },
@@ -1559,10 +1559,10 @@
    "memo": "커피값",
    "cat": "cafe",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796570059832,
+   "updatedAt": 1796736150375,
    "createdAt": 1796570059832,
    "id": "mxbzfe48bact5p8v"
   },
@@ -1573,10 +1573,10 @@
    "memo": "택시비",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796570097289,
+   "updatedAt": 1796736150447,
    "createdAt": 1796570097289,
    "id": "mxbzg70pbt2lrt5x"
   },
@@ -1587,10 +1587,10 @@
    "memo": "피자",
    "cat": "food",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796570116167,
+   "updatedAt": 1796736150524,
    "createdAt": 1796570116167,
    "id": "mxbzgll3dqqa6rvc"
   },
@@ -1601,10 +1601,10 @@
    "memo": "택시비",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796570188477,
+   "updatedAt": 1796736150600,
    "createdAt": 1796570188477,
    "id": "mxbzi5dpygea4284"
   },
@@ -1615,10 +1615,10 @@
    "memo": "짚라인",
    "cat": "tour",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796570378210,
+   "updatedAt": 1796736150672,
    "createdAt": 1796570378210,
    "id": "mxbzm7s2fjpft846"
   },
@@ -1629,13 +1629,59 @@
    "memo": "기름 충전",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxeqba5hb088tzlb",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796570444752,
+   "updatedAt": 1796736150742,
    "createdAt": 1796570444752,
    "id": "mxbznn4gdqe7kg9f"
   }
  ],
- "rounds": []
+ "rounds": [
+  {
+   "closedAt": 1796736150053,
+   "rate": 39.66,
+   "roundUnit": 10,
+   "totalThb": 19507,
+   "count": 10,
+   "from": "2026-12-05",
+   "to": "2026-12-06",
+   "teams": [
+    {
+     "id": "mmwm7q4dcl32h",
+     "name": "308호팀(김창호, 쁠라)",
+     "size": 2,
+     "isT": true,
+     "thb": 6000.67,
+     "krw": 237990,
+     "paidThb": 19507,
+     "netThb": -13506.33,
+     "netKrw": -535660
+    },
+    {
+     "id": "mmwm7qc0q3dxo",
+     "name": "205호팀(김기연, 백연순)",
+     "size": 2,
+     "isT": false,
+     "thb": 6500.67,
+     "krw": 257820,
+     "paidThb": 0,
+     "netThb": 6500.67,
+     "netKrw": 257820
+    },
+    {
+     "id": "mmwm7r44ecssr",
+     "name": "301호팀(양성호, 김홍순)",
+     "size": 2,
+     "isT": false,
+     "thb": 7005.67,
+     "krw": 277840,
+     "paidThb": 0,
+     "netThb": 7005.67,
+     "netKrw": 277840
+    }
+   ],
+   "id": "mxeqba5hb088tzlb"
+  }
+ ]
 }
