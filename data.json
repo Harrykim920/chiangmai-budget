@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796736572523,
+ "updatedAt": 1796736609084,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.66,
@@ -1763,6 +1763,23 @@
    "updatedAt": 1796736570246,
    "createdAt": 1796736564943,
    "id": "mxeqk6a73o31bm4k"
+  },
+  {
+   "amount": 54,
+   "title": "숙소 - 마사지샵 택시비",
+   "date": "2026-12-08",
+   "memo": "택시비",
+   "cat": "trans",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796736606449,
+   "createdAt": 1796736606449,
+   "id": "mxeql2b5qtril5os"
   }
  ],
  "rounds": [
