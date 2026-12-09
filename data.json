@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796736696839,
+ "updatedAt": 1796827060676,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.66,
@@ -1643,10 +1643,10 @@
    "memo": "사진",
    "cat": "food",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736253166,
+   "updatedAt": 1796827057378,
    "createdAt": 1796736253166,
    "id": "mxeqdhpqfwrllj2e"
   },
@@ -1659,10 +1659,10 @@
    "who": [
     "mmwm7qc0q3dxo"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736319745,
+   "updatedAt": 1796827057492,
    "createdAt": 1796736319745,
    "id": "mxeqex35v8ckepot"
   },
@@ -1673,10 +1673,10 @@
    "memo": "중국집 고담",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736359459,
+   "updatedAt": 1796827057600,
    "createdAt": 1796736359459,
    "id": "mxeqfrqc2y3hwfff"
   },
@@ -1687,10 +1687,10 @@
    "memo": "택시비",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736381606,
+   "updatedAt": 1796827057706,
    "createdAt": 1796736381606,
    "id": "mxeqg8tiotu9kvbp"
   },
@@ -1701,10 +1701,10 @@
    "memo": "점심",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736440357,
+   "updatedAt": 1796827057788,
    "createdAt": 1796736440357,
    "id": "mxeqhi5hnkry286r"
   },
@@ -1715,10 +1715,10 @@
    "memo": "점심",
    "cat": "food",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736463915,
+   "updatedAt": 1796827057886,
    "createdAt": 1796736463915,
    "id": "mxeqi0bv33etyhq1"
   },
@@ -1729,10 +1729,10 @@
    "memo": "택시비",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736484420,
+   "updatedAt": 1796827057972,
    "createdAt": 1796736484420,
    "id": "mxeqig5gl3mq90sc"
   },
@@ -1743,10 +1743,10 @@
    "memo": "두리안",
    "cat": "shop",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736502152,
+   "updatedAt": 1796827058070,
    "createdAt": 1796736502152,
    "id": "mxeqitu00y8cvf68"
   },
@@ -1757,10 +1757,10 @@
    "memo": "택시비",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736570246,
+   "updatedAt": 1796827058154,
    "createdAt": 1796736564943,
    "id": "mxeqk6a73o31bm4k"
   },
@@ -1774,10 +1774,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736606449,
+   "updatedAt": 1796827058246,
    "createdAt": 1796736606449,
    "id": "mxeql2b5qtril5os"
   },
@@ -1791,10 +1791,10 @@
     "mmwm7qc0q3dxo",
     "mmwm7r44ecssr"
    ],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736635152,
+   "updatedAt": 1796827058341,
    "createdAt": 1796736635152,
    "id": "mxeqloggvxt59txj"
   },
@@ -1805,10 +1805,10 @@
    "memo": "택시비",
    "cat": "trans",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736659422,
+   "updatedAt": 1796827058443,
    "createdAt": 1796736659422,
    "id": "mxeqm76mnlmc3d8l"
   },
@@ -1819,10 +1819,10 @@
    "memo": "초밥",
    "cat": "food",
    "who": [],
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxg8fqo5zz7fp17n",
+   "settledRate": 39.66,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1796736694224,
+   "updatedAt": 1796827058534,
    "createdAt": 1796736694224,
    "id": "mxeqmy1cko95y52z"
   }
@@ -1872,6 +1872,51 @@
     }
    ],
    "id": "mxeqba5hb088tzlb"
+  },
+  {
+   "closedAt": 1796827057349,
+   "rate": 39.66,
+   "roundUnit": 10,
+   "totalThb": 12408,
+   "count": 13,
+   "from": "2026-12-07",
+   "to": "2026-12-08",
+   "teams": [
+    {
+     "id": "mmwm7q4dcl32h",
+     "name": "308호팀(김창호, 쁠라)",
+     "size": 2,
+     "isT": true,
+     "thb": 2930,
+     "krw": 116200,
+     "paidThb": 12408,
+     "netThb": -9478,
+     "netKrw": -375900
+    },
+    {
+     "id": "mmwm7qc0q3dxo",
+     "name": "205호팀(김기연, 백연순)",
+     "size": 2,
+     "isT": false,
+     "thb": 6469,
+     "krw": 256560,
+     "paidThb": 0,
+     "netThb": 6469,
+     "netKrw": 256560
+    },
+    {
+     "id": "mmwm7r44ecssr",
+     "name": "301호팀(양성호, 김홍순)",
+     "size": 2,
+     "isT": false,
+     "thb": 3009,
+     "krw": 119340,
+     "paidThb": 0,
+     "netThb": 3009,
+     "netKrw": 119340
+    }
+   ],
+   "id": "mxg8fqo5zz7fp17n"
   }
  ]
 }
