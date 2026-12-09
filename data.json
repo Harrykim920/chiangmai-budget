@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796827252258,
+ "updatedAt": 1796827285657,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.66,
@@ -1872,6 +1872,20 @@
    "updatedAt": 1796827250206,
    "createdAt": 1796827250206,
    "id": "mxg8jvhag23vgq3r"
+  },
+  {
+   "amount": 300,
+   "title": "트래킹 가이드",
+   "date": "2026-12-09",
+   "memo": "300",
+   "cat": "tour",
+   "who": [],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796827283417,
+   "createdAt": 1796827283417,
+   "id": "mxg8kl3t8mp27y30"
   }
  ],
  "rounds": [
