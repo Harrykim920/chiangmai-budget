@@ -1,5 +1,5 @@
 {
- "updatedAt": 1796827420336,
+ "updatedAt": 1796827514154,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.66,
@@ -1933,6 +1933,23 @@
    "updatedAt": 1796827418161,
    "createdAt": 1796827418161,
    "id": "mxg8nh2pl674xjbk"
+  },
+  {
+   "amount": 400,
+   "title": "파처 협곡 입장료",
+   "date": "2026-12-09",
+   "memo": "입장료",
+   "cat": "tour",
+   "who": [
+    "mmwm7qc0q3dxo",
+    "mmwm7r44ecssr"
+   ],
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1796827511890,
+   "createdAt": 1796827511890,
+   "id": "mxg8phebvklxmsux"
   }
  ],
  "rounds": [
