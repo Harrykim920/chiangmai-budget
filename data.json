@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797135908734,
+ "updatedAt": 1797135969780,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.32,
@@ -2076,6 +2076,21 @@
    "updatedAt": 1797135905924,
    "createdAt": 1797135905924,
    "id": "mxlcbfr847dnzunv"
+  },
+  {
+   "amount": 1400,
+   "title": "보트 대여비",
+   "date": "2026-12-10",
+   "memo": "보트 대여비",
+   "cat": "tour",
+   "who": [],
+   "cnt": {},
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1797135966211,
+   "createdAt": 1797135966211,
+   "id": "mxlccq9vuzu9yl9q"
   }
  ],
  "rounds": [
