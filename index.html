@@ -227,6 +227,9 @@
   .gs-sub a{color:var(--green)}
   .gs-btns{display:flex;gap:6px}
   .gs-sub.err{color:var(--terra)}
+  .cnt-row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 0}
+  .cnt-name{font-size:14px;font-weight:600;min-width:0}
+  .cnt-btns{display:flex;gap:6px;flex:none}
   .owner-bar{max-width:720px;margin:6px auto 0;padding:0 16px 110px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12.5px;color:var(--muted)}
   .owner-bar .link-btn{color:var(--muted)}
   body.viewer{zoom:1.12}
@@ -343,7 +346,7 @@
       <div class="hint">자동 복사가 막혀 있어요. 아래 내용을 길게 눌러 복사해 주세요.</div>
       <textarea class="input" id="copyArea" readonly></textarea>
     </div>
-    <p class="footnote">정산 전 지출만 계산해요. 각 지출은 함께한 팀의 인원수만큼 나눠요(2명 팀 3개가 다 같이 쓰면 1/3씩). 다른 팀이 결제한 돈은 그 팀이 보낼 돈에서 빼요. 정산을 마감하면 그 내역은 ‘정산 완료’로 바뀌고 아래 지난 정산에 남아요.</p>
+    <p class="footnote">정산 전 지출만 계산해요. 각 지출은 실제로 함께한 사람 수대로 나눠요(6명이 다 같이 쓰면 팀당 1/3씩, 한 팀에서 1명이 빠지면 5명으로 나눠 그 팀은 1명 몫만). 다른 팀이 결제한 돈은 그 팀이 보낼 돈에서 빼요. 정산을 마감하면 그 내역은 ‘정산 완료’로 바뀌고 아래 지난 정산에 남아요.</p>
 
     <h2 class="sec-title" id="histTitle" hidden>지난 정산</h2>
     <div id="roundList"></div>
@@ -375,6 +378,7 @@
     <div class="field" id="fWhoField">
       <span class="flabel">어느 팀이 함께했나요? <span style="font-weight:400">(이 팀들끼리 나눠요)</span></span>
       <div class="chips" id="fWho"></div>
+      <div id="fCnt"></div>
     </div>
     <div class="field">
       <span class="flabel">정산 상태</span>
@@ -495,6 +499,10 @@
   };
   const krwOf = e => { const r = rateOf(e); return r ? (+e.amount||0)*r : null; };
   const krwSum = list => { let t = 0; for(const e of list){ const k = krwOf(e); if(k==null) return null; t += k; } return t; };
+  const cntOf = (e, id) => { const m = teams().find(x=>x.id===id); const n = e && e.cnt ? +e.cnt[id] : NaN; return n>=1 && n<=sizeOf(m) ? n : sizeOf(m); };
+  const peopleOf = e => participantsOf(e).reduce((s,id)=>s+cntOf(e,id),0);
+  const partLabel = e => participantsOf(e).map(id => teamName(id) + (cntOf(e,id) < sizeOf(teams().find(x=>x.id===id)) ? ` ${cntOf(e,id)}명` : "")).join("·");
+  const isCustom = e => { const ms=teams(); return participantsOf(e).length < ms.length || participantsOf(e).some(id=>cntOf(e,id) < sizeOf(ms.find(x=>x.id===id))); };
   const teamName = id => { const m=teams().find(x=>x.id===id); return m?m.name:""; };
   const roundUnit = () => [1,10,100,1000].includes(+settings.roundUnit) ? +settings.roundUnit : 10;
   const roundKrw = (v,u) => { u=u||roundUnit(); return Math.round(v/u)*u; };
@@ -503,7 +511,7 @@
     let unassigned = 0;
     list.forEach(e => { const a=+e.amount||0; const p=participantsOf(e);
       if(!p.length){ unassigned+=a; return; }
-      const w = p.map(id=>sizeOf(ms.find(m=>m.id===id))); const W = w.reduce((x,y)=>x+y,0);
+      const w = p.map(id=>cntOf(e,id)); const W = w.reduce((x,y)=>x+y,0);
       p.forEach((id,i)=>shares[id]+=a*w[i]/W);
       const py = payerOf(e); if(py && py in paidBy) paidBy[py]+=a; });
     const net = {}; ms.forEach(m=>net[m.id]=shares[m.id]-paidBy[m.id]);
@@ -583,7 +591,7 @@
           const c = catOf(e.cat), parts = participantsOf(e), ok = isSettled(e);
           const partial = allIds.length && parts.length < allIds.length;
           const py = payerOf(e);
-          const meta = [c.name, py && py!==settings.treasurerId ? "💳 "+teamName(py)+" 결제" : "", partial ? parts.map(teamName).join("·") + "만" : "", e.memo].filter(Boolean).map(esc).join(" · ");
+          const meta = [c.name, py && py!==settings.treasurerId ? "💳 "+teamName(py)+" 결제" : "", isCustom(e) ? "👥 " + partLabel(e) + ` (${peopleOf(e)}명)` : "", e.memo].filter(Boolean).map(esc).join(" · ");
           const tag = canWrite ? "button" : "div";
           return `<${tag} class="item ${ok?"settled":""}" ${canWrite?`data-id="${esc(e.id)}" type="button"`:""}>
             <div class="cat-ic" style="background:${c.c}1f">${c.ic}</div>
@@ -699,9 +707,9 @@
       open.slice().sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:(a.createdAt||0)-(b.createdAt||0)).forEach(e => {
         const a = +e.amount||0, p = participantsOf(e);
         if(p.includes(m.id)){
-          const w = p.map(id=>sizeOf(all.find(x=>x.id===id))); const W = w.reduce((x,y)=>x+y,0);
-          const sh = a*sizeOf(m)/W;
-          shareRows.push({e, sh, note: p.length===all.length ? `${p.length}팀 나눔` : p.map(teamName).join("·")+" 나눔"});
+          const W = p.reduce((x,id)=>x+cntOf(e,id),0);
+          const sh = a*cntOf(e,m.id)/W;
+          shareRows.push({e, sh, note: `${W}명 나눔` + (isCustom(e) ? ` (${partLabel(e)})` : "") + ` · 이 팀 ${cntOf(e,m.id)}명`});
         }
         if(payerOf(e)===m.id) payRows.push({e});
       });
@@ -728,7 +736,7 @@
       const right = isT ? `<span class="paid-tag">총무 팀</span>`
         : canWrite ? `<button class="st-btn ${done?"ok":""}" data-paid="${esc(m.id)}">${done?"✓ 정산 완료":"정산 이전"}</button>`
         : `<span class="st ${done?"ok":"no"}" style="font-size:13px;padding:6px 10px">${done?"✓ 정산 완료":"정산 이전"}</span>`;
-      const perP = sz>1 ? ` · 1인 ${fmt(conv(s/sz))}` : "";
+      const perP = (sz>1 && !open.some(e=>participantsOf(e).includes(m.id) && cntOf(e,m.id)<sz)) ? ` · 1인 ${fmt(conv(s/sz))}` : "";
       let sendLine, amt, cls = "";
       const nT = net[m.id]||0;
       const amtHtml = (k,t) => `${fmt(k)}${r?`<small>${thb(t)}</small>`:""}`;
@@ -833,12 +841,19 @@
 
   /* ---------- expense sheet ---------- */
   function renderFormCats(){ $("#fCats").innerHTML = CATS.map(c=>`<button type="button" class="chip ${formCat===c.id?"on":""}" data-fcat="${c.id}">${c.ic} ${esc(c.name)}</button>`).join(""); }
+  let formCnt = {};
   function renderFormWho(){
     const ms = teams();
     $("#fWhoField").hidden = !ms.length;
     const all = ms.length && ms.every(m=>formWho.has(m.id));
     $("#fWho").innerHTML = `<button type="button" class="chip ${all?"on":""}" data-who="__all">전체 팀</button>` +
       ms.map(m=>`<button type="button" class="chip ${!all&&formWho.has(m.id)?"on":""}" data-who="${esc(m.id)}">${esc(m.name)}</button>`).join("");
+    const rows = ms.filter(m=>formWho.has(m.id) && sizeOf(m)>1);
+    let total = 0; ms.filter(m=>formWho.has(m.id)).forEach(m=>{ total += (formCnt[m.id] || sizeOf(m)); });
+    $("#fCnt").innerHTML = rows.length ? `<div style="margin:12px 0 6px;font-size:13px;color:var(--muted);font-weight:500">몇 명이 함께했나요? <span style="font-weight:400">(빠진 사람이 있으면 줄여주세요)</span></div>` +
+      rows.map(m => { const n = formCnt[m.id] || sizeOf(m);
+        return `<div class="cnt-row"><span class="cnt-name">${esc(m.name)}</span><span class="cnt-btns">${Array.from({length:sizeOf(m)},(_,i)=>i+1).map(k=>`<button type="button" class="chip ${n===k?"on":""}" data-cnt="${esc(m.id)}" data-n="${k}">${k}명</button>`).join("")}</span></div>`; }).join("") +
+      `<div class="hint">총 <b>${total}명</b>이 나눠요.</div>` : "";
   }
   let formPayer = "";
   function renderFormPay(){
@@ -860,6 +875,7 @@
     $("#fMemo").value = e ? (e.memo||"") : "";
     formCat = e ? (e.cat||"etc") : "food";
     formWho = new Set(e ? participantsOf(e) : teams().map(m=>m.id));
+    formCnt = {}; if(e) teams().forEach(m=>{ const n = cntOf(e,m.id); if(n < sizeOf(m)) formCnt[m.id] = n; });
     formSettled = e ? isSettled(e) : false;
     $("#fSRate").value = e && isSettled(e) ? (rateOf(e) || "") : "";
     formPayer = e ? payerOf(e) : (settings.treasurerId || (teams()[0]||{}).id || "");
@@ -872,6 +888,12 @@
   $("#fCats").addEventListener("click", ev => { const b=ev.target.closest("[data-fcat]"); if(!b) return; formCat=b.dataset.fcat; renderFormCats(); });
   $("#fPay").addEventListener("click", ev => { const b=ev.target.closest("[data-pay]"); if(!b) return; formPayer=b.dataset.pay; renderFormPay(); });
   $("#fStatus").addEventListener("click", ev => { const b=ev.target.closest("[data-st]"); if(!b) return; formSettled = b.dataset.st==="1"; renderFormStatus(); });
+  $("#fCnt").addEventListener("click", ev => {
+    const b = ev.target.closest("[data-cnt]"); if(!b) return;
+    const m = teams().find(x=>x.id===b.dataset.cnt); const n = +b.dataset.n;
+    if(m && n >= sizeOf(m)) delete formCnt[m.id]; else formCnt[b.dataset.cnt] = n;
+    renderFormWho();
+  });
   $("#fWho").addEventListener("click", ev => {
     const b=ev.target.closest("[data-who]"); if(!b) return;
     const ms = teams(), id=b.dataset.who, all = ms.every(m=>formWho.has(m.id));
@@ -893,6 +915,7 @@
     const data = {
       amount: Math.round(amount*100)/100, title, date: $("#fDate").value || todayStr(),
       memo: $("#fMemo").value.trim(), cat: formCat, who: allSel ? [] : [...formWho],
+      cnt: (()=>{ const c={}; ms.forEach(m=>{ if(formWho.has(m.id) && formCnt[m.id] && formCnt[m.id] < sizeOf(m)) c[m.id]=formCnt[m.id]; }); return c; })(),
       settled: formSettled ? (old.settled || "manual") : "",
       settledRate: formSettled ? (parseFloat(String($("#fSRate").value).replace(/,/g,""))>0 ? Math.round(parseFloat(String($("#fSRate").value).replace(/,/g,""))*10000)/10000 : "") : "", payer: formPayer || "",
       updatedAt: Date.now(), createdAt: old.createdAt || Date.now()
@@ -1063,7 +1086,7 @@
     const q = v => String(v==null?"":v).replace(/[\t\n\r]+/g," ");
     const rows = [["날짜","내용","카테고리","금액(THB)","금액(KRW)","결제 팀","함께한 팀","정산 상태","메모"]];
     expenses.slice().sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:(a.createdAt||0)-(b.createdAt||0)).forEach(e => {
-      rows.push([e.date, e.title, catOf(e.cat).name, +e.amount||0, krwOf(e)!=null?Math.round(krwOf(e)):"", teamName(payerOf(e))||"총무", participantsOf(e).map(teamName).join("/"), isSettled(e)?"정산 완료":"정산 이전", e.memo||""]);
+      rows.push([e.date, e.title, catOf(e.cat).name, +e.amount||0, krwOf(e)!=null?Math.round(krwOf(e)):"", teamName(payerOf(e))||"총무", (isCustom(e) ? partLabel(e) : "전체") + ` (${peopleOf(e)}명)`, isSettled(e)?"정산 완료":"정산 이전", e.memo||""]);
     });
     copyText(rows.map(r=>r.map(q).join("\t")).join("\n"), "복사했어요. 엑셀·구글 시트의 A1 칸에 붙여넣으세요");
   });
@@ -1137,7 +1160,7 @@
       const a=+e.amount||0, ok=isSettled(e), rn=4+i;
       const row = ws.getRow(rn);
       row.values = [e.date, WD[dParts(e.date).wd], e.title, catOf(e.cat).name, a, krwOf(e)!=null?Math.round(krwOf(e)):null,
-        teamName(payerOf(e))||"총무", participantsOf(e).length===ms.length?"전체":participantsOf(e).map(teamName).join(", "), ok?"정산 완료":"정산 이전", e.memo||"", rateOf(e)||""];
+        teamName(payerOf(e))||"총무", (isCustom(e) ? partLabel(e) : "전체") + ` (${peopleOf(e)}명)`, ok?"정산 완료":"정산 이전", e.memo||"", rateOf(e)||""];
       row.getCell(5).numFmt=F_THB; row.getCell(6).numFmt=F_KRW;
       row.getCell(1).alignment=row.getCell(2).alignment=row.getCell(9).alignment={horizontal:"center"};
       row.getCell(9).font={bold:true,color:{argb: ok?"FF0F5C4D":"FFC8553D"}};
