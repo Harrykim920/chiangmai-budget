@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797136213933,
+ "updatedAt": 1797136395686,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.32,
@@ -2151,6 +2151,23 @@
    "updatedAt": 1797136211252,
    "createdAt": 1797136211252,
    "id": "mxlchzck9iv8cxyp"
+  },
+  {
+   "amount": 130,
+   "title": "숙소 - 카페 택시비",
+   "date": "2026-12-12",
+   "memo": "택시비",
+   "cat": "trans",
+   "who": [],
+   "cnt": {
+    "mmwm7q4dcl32h": 1
+   },
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1797136393412,
+   "createdAt": 1797136393412,
+   "id": "mxlclvwkukvli5ig"
   }
  ],
  "rounds": [
