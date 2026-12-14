@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797136510841,
+ "updatedAt": 1797256067602,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.32,
@@ -1972,10 +1972,10 @@
    "cnt": {
     "mmwm7r44ecssr": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797135550151,
+   "updatedAt": 1797256064188,
    "createdAt": 1797135550151,
    "id": "mxlc3t8nzlndqs3a"
   },
@@ -1989,10 +1989,10 @@
    "cnt": {
     "mmwm7r44ecssr": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797135612439,
+   "updatedAt": 1797256064268,
    "createdAt": 1797135612439,
    "id": "mxlc55awwzqkn05v"
   },
@@ -2006,10 +2006,10 @@
    "cnt": {
     "mmwm7r44ecssr": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797135677233,
+   "updatedAt": 1797256064355,
    "createdAt": 1797135671736,
    "id": "mxlc6f20xl5q47c0"
   },
@@ -2023,10 +2023,10 @@
    "cnt": {
     "mmwm7r44ecssr": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797135717285,
+   "updatedAt": 1797256064434,
    "createdAt": 1797135717285,
    "id": "mxlc7e79jldqlmt3"
   },
@@ -2038,10 +2038,10 @@
    "cat": "shop",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797135742583,
+   "updatedAt": 1797256064536,
    "createdAt": 1797135737409,
    "id": "mxlc7tq9yvoo6vd2"
   },
@@ -2053,10 +2053,10 @@
    "cat": "shop",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797135827583,
+   "updatedAt": 1797256064626,
    "createdAt": 1797135827583,
    "id": "mxlc9rb4yez4bovg"
   },
@@ -2070,10 +2070,10 @@
    "cnt": {
     "mmwm7r44ecssr": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797135905924,
+   "updatedAt": 1797256064709,
    "createdAt": 1797135905924,
    "id": "mxlcbfr847dnzunv"
   },
@@ -2085,10 +2085,10 @@
    "cat": "tour",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797135966211,
+   "updatedAt": 1797256064792,
    "createdAt": 1797135966211,
    "id": "mxlccq9vuzu9yl9q"
   },
@@ -2100,10 +2100,10 @@
    "cat": "cafe",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797136005557,
+   "updatedAt": 1797256064865,
    "createdAt": 1797136005557,
    "id": "mxlcdkmtgefswgyi"
   },
@@ -2115,10 +2115,10 @@
    "cat": "food",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797136060347,
+   "updatedAt": 1797256064940,
    "createdAt": 1797136060347,
    "id": "mxlceqwrw4hfd3hh"
   },
@@ -2130,10 +2130,10 @@
    "cat": "trans",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797136118841,
+   "updatedAt": 1797256065013,
    "createdAt": 1797136118841,
    "id": "mxlcg01l08hpslhw"
   },
@@ -2145,10 +2145,10 @@
    "cat": "trans",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797136211252,
+   "updatedAt": 1797256065098,
    "createdAt": 1797136211252,
    "id": "mxlchzck9iv8cxyp"
   },
@@ -2162,10 +2162,10 @@
    "cnt": {
     "mmwm7q4dcl32h": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797136393412,
+   "updatedAt": 1797256065179,
    "createdAt": 1797136393412,
    "id": "mxlclvwkukvli5ig"
   },
@@ -2179,10 +2179,10 @@
    "cnt": {
     "mmwm7q4dcl32h": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797136431947,
+   "updatedAt": 1797256065269,
    "createdAt": 1797136431947,
    "id": "mxlcmpmzr5ye82yq"
   },
@@ -2196,10 +2196,10 @@
    "cnt": {
     "mmwm7q4dcl32h": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797136472454,
+   "updatedAt": 1797256065350,
    "createdAt": 1797136472454,
    "id": "mxlcnkw65cwjemsv"
   },
@@ -2213,10 +2213,10 @@
    "cnt": {
     "mmwm7q4dcl32h": 1
    },
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxnbuugcvo3pjw5m",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797136508412,
+   "updatedAt": 1797256065426,
    "createdAt": 1797136508412,
    "id": "mxlcocn0jcvbqwo5"
   }
@@ -2356,6 +2356,51 @@
     }
    ],
    "id": "mxlbhest5k2i3r3k"
+  },
+  {
+   "closedAt": 1797256064172,
+   "rate": 39.32,
+   "roundUnit": 10,
+   "totalThb": 16902,
+   "count": 16,
+   "from": "2026-12-10",
+   "to": "2026-12-12",
+   "teams": [
+    {
+     "id": "mmwm7q4dcl32h",
+     "name": "308호팀(김창호, 쁠라)",
+     "size": 2,
+     "isT": true,
+     "thb": 5284.47,
+     "krw": 207790,
+     "paidThb": 16902,
+     "netThb": -11617.53,
+     "netKrw": -456800
+    },
+    {
+     "id": "mmwm7qc0q3dxo",
+     "name": "205호팀(김기연, 백연순)",
+     "size": 2,
+     "isT": false,
+     "thb": 5934.47,
+     "krw": 233340,
+     "paidThb": 0,
+     "netThb": 5934.47,
+     "netKrw": 233340
+    },
+    {
+     "id": "mmwm7r44ecssr",
+     "name": "301호팀(양성호, 김홍순)",
+     "size": 2,
+     "isT": false,
+     "thb": 5683.07,
+     "krw": 223460,
+     "paidThb": 0,
+     "netThb": 5683.07,
+     "netKrw": 223460
+    }
+   ],
+   "id": "mxnbuugcvo3pjw5m"
   }
  ]
 }
