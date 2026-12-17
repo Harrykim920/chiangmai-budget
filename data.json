@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797492551267,
+ "updatedAt": 1797528477982,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.32,
@@ -2466,10 +2466,10 @@
    "cat": "trans",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492131190,
+   "updatedAt": 1797528475316,
    "createdAt": 1797492131190,
    "id": "mxr8ekxjq7j7o5ta"
   },
@@ -2481,10 +2481,10 @@
    "cat": "cafe",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492159457,
+   "updatedAt": 1797528475412,
    "createdAt": 1797492159457,
    "id": "mxr8f6qpzox22t5a"
   },
@@ -2496,10 +2496,10 @@
    "cat": "trans",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492197858,
+   "updatedAt": 1797528475527,
    "createdAt": 1797492192623,
    "id": "mxr8fwbzvv4ej8dc"
   },
@@ -2511,10 +2511,10 @@
    "cat": "food",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492226368,
+   "updatedAt": 1797528475610,
    "createdAt": 1797492226368,
    "id": "mxr8gmdc120u2glt"
   },
@@ -2526,10 +2526,10 @@
    "cat": "trans",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492290322,
+   "updatedAt": 1797528475693,
    "createdAt": 1797492285244,
    "id": "mxr8hvssjjds8gyr"
   },
@@ -2541,10 +2541,10 @@
    "cat": "stay",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492425588,
+   "updatedAt": 1797528475771,
    "createdAt": 1797492425588,
    "id": "mxr8kw38t3mwq4lp"
   },
@@ -2556,10 +2556,10 @@
    "cat": "shop",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492466906,
+   "updatedAt": 1797528475849,
    "createdAt": 1797492466906,
    "id": "mxr8lryy7lj3jt54"
   },
@@ -2571,10 +2571,10 @@
    "cat": "etc",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492492542,
+   "updatedAt": 1797528475941,
    "createdAt": 1797492492542,
    "id": "mxr8mbr2et7rdv8n"
   },
@@ -2586,10 +2586,10 @@
    "cat": "trans",
    "who": [],
    "cnt": {},
-   "settled": "",
-   "settledRate": "",
+   "settled": "mxru1k80wfsugpdj",
+   "settledRate": 39.32,
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492549208,
+   "updatedAt": 1797528476025,
    "createdAt": 1797492549208,
    "id": "mxr8njh44knhiemr"
   }
@@ -2819,6 +2819,51 @@
     }
    ],
    "id": "mxq1eu8smoge9t1t"
+  },
+  {
+   "closedAt": 1797528475296,
+   "rate": 39.32,
+   "roundUnit": 10,
+   "totalThb": 12203,
+   "count": 9,
+   "from": "2026-12-15",
+   "to": "2026-12-15",
+   "teams": [
+    {
+     "id": "mmwm7q4dcl32h",
+     "name": "308호팀(김창호, 쁠라)",
+     "size": 2,
+     "isT": true,
+     "thb": 4067.67,
+     "krw": 159940,
+     "paidThb": 12203,
+     "netThb": -8135.33,
+     "netKrw": -319880
+    },
+    {
+     "id": "mmwm7qc0q3dxo",
+     "name": "205호팀(김기연, 백연순)",
+     "size": 2,
+     "isT": false,
+     "thb": 4067.67,
+     "krw": 159940,
+     "paidThb": 0,
+     "netThb": 4067.67,
+     "netKrw": 159940
+    },
+    {
+     "id": "mmwm7r44ecssr",
+     "name": "301호팀(양성호, 김홍순)",
+     "size": 2,
+     "isT": false,
+     "thb": 4067.67,
+     "krw": 159940,
+     "paidThb": 0,
+     "netThb": 4067.67,
+     "netKrw": 159940
+    }
+   ],
+   "id": "mxru1k80wfsugpdj"
   }
  ]
 }
