@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797492225887,
+ "updatedAt": 1797492229349,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.32,
@@ -2491,7 +2491,7 @@
   {
    "amount": 170,
    "title": "커피숍 - 점심 식당 택시비",
-   "date": "2026-12-17",
+   "date": "2026-12-15",
    "memo": "택시비",
    "cat": "trans",
    "who": [],
@@ -2499,9 +2499,24 @@
    "settled": "",
    "settledRate": "",
    "payer": "mmwm7q4dcl32h",
-   "updatedAt": 1797492192623,
+   "updatedAt": 1797492197858,
    "createdAt": 1797492192623,
    "id": "mxr8fwbzvv4ej8dc"
+  },
+  {
+   "amount": 3270,
+   "title": "점심 포크립",
+   "date": "2026-12-15",
+   "memo": "폭립",
+   "cat": "food",
+   "who": [],
+   "cnt": {},
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1797492226368,
+   "createdAt": 1797492226368,
+   "id": "mxr8gmdc120u2glt"
   }
  ],
  "rounds": [
