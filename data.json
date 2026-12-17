@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797492468725,
+ "updatedAt": 1797492494873,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.32,
@@ -2562,6 +2562,21 @@
    "updatedAt": 1797492466906,
    "createdAt": 1797492466906,
    "id": "mxr8lryy7lj3jt54"
+  },
+  {
+   "amount": 900,
+   "title": "헤어드라이어 대여비",
+   "date": "2026-12-15",
+   "memo": "헤어드라이어 대여",
+   "cat": "etc",
+   "who": [],
+   "cnt": {},
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1797492492542,
+   "createdAt": 1797492492542,
+   "id": "mxr8mbr2et7rdv8n"
   }
  ],
  "rounds": [
