@@ -1,5 +1,5 @@
 {
- "updatedAt": 1797492427641,
+ "updatedAt": 1797492468725,
  "settings": {
   "tripName": "치앙마이 한달살기 공동경비",
   "rate": 39.32,
@@ -2547,6 +2547,21 @@
    "updatedAt": 1797492425588,
    "createdAt": 1797492425588,
    "id": "mxr8kw38t3mwq4lp"
+  },
+  {
+   "amount": 120,
+   "title": "생수 2팩 주문",
+   "date": "2026-12-15",
+   "memo": "생수",
+   "cat": "shop",
+   "who": [],
+   "cnt": {},
+   "settled": "",
+   "settledRate": "",
+   "payer": "mmwm7q4dcl32h",
+   "updatedAt": 1797492466906,
+   "createdAt": 1797492466906,
+   "id": "mxr8lryy7lj3jt54"
   }
  ],
  "rounds": [
